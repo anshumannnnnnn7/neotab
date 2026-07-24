@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+
+  "name": "NeoTab",
+
+  "version": "1.0",
+
+  "description": "Anime New Tab",
+
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+
+  "permissions": [],
+
+  "host_permissions": []
+}
